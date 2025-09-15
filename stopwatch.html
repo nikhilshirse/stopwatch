@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Stopwatch</title>
+    <link rel="stylesheet" href="stopwatch.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="stopwatch-container">
+        <h1>Precision Stopwatch</h1>
+        <div class="display" id="display">00:00:00.000</div>
+        <div class="controls">
+            <button id="startBtn" class="btn start"><i class="fas fa-play"></i> Start</button>
+            <button id="stopBtn" class="btn stop" disabled><i class="fas fa-stop"></i> Stop</button>
+            <button id="resetBtn" class="btn reset"><i class="fas fa-undo"></i> Reset</button>
+            <button id="lapBtn" class="btn lap"><i class="fas fa-flag"></i> Lap</button>
+        </div>
+        <div class="laps-container">
+            <h2>Lap Times</h2>
+            <div class="laps" id="laps"></div>
+        </div>
+    </div>
+    <script src="stopwatch.js"></script>
+</body>
+</html>
+
